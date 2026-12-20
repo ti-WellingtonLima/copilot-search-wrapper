@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Uma interface de perguntas e respostas utilizando GitHub Copilot SDK.">
+  <title>Busca AI — Copilot</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a href="/" class="brand-small" aria-label="Página inicial">Busca<span>AI</span></a>
+    <span class="badge">Powered by GitHub Copilot SDK</span>
+  </header>
+  <main class="main" id="main">
+    <section class="hero" id="hero">
+      <div class="logo" aria-label="Busca AI"><span class="blue">B</span><span class="red">u</span><span class="yellow">s</span><span class="blue">c</span><span class="green">a</span><span class="red">AI</span></div>
+      <p class="tagline">O que você gostaria de descobrir hoje?</p>
+    </section>
+    <section class="chat" id="chat" aria-label="Conversa com a inteligência artificial" aria-live="polite"></section>
+    <form id="search-form" class="search-panel">
+      <label class="sr-only" for="prompt">Faça sua pergunta</label>
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="search-icon"><circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <textarea id="prompt" rows="1" maxlength="1800" placeholder="Pergunte qualquer coisa..." required></textarea>
+        <button type="submit" id="submit" aria-label="Enviar pergunta" title="Enviar pergunta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 7-7 7 7M12 5v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <div class="helper"><span>Respostas geradas por IA podem conter erros.</span><button type="button" id="new-chat">Nova conversa</button></div>
+    </form>
+    <div class="suggestions" id="suggestions">
+      <button type="button" data-prompt="Explique inteligência artificial de forma simples.">O que é inteligência artificial?</button>
+      <button type="button" data-prompt="Me ajude a planejar uma rotina de estudos de programação.">Planejar estudos</button>
+      <button type="button" data-prompt="Dê cinco ideias criativas para projetos de tecnologia.">Ideias para projetos</button>
+    </div>
+  </main>
+  <footer>Projeto demonstrativo · Não é afiliado ao Google · Não pesquisa a web em tempo real</footer>
+</body>
+</html>
